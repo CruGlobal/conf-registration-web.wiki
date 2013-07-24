@@ -23,6 +23,13 @@
 1. Install nodejs using apt-get.
 2. Open Terminal and type `npm -g install yo'.
 
-# Clone the Repository
+# Clone the Repository and Install Dependencies
 ## Windows
 Install git using the installer from http://git-scm.com/download/win. Add git to PATH if the installer asks.
+
+## All OSes
+Run the following commands in Terminal or Command Prompt.
+1. `git clone https://github.com/CruGlobal/conf-registration-web.git`
+2. `cd conf-registration-web`
+3. `npm install`
+4. `bower install`
