@@ -34,3 +34,6 @@ Run the following commands in Terminal or Command Prompt.
 2. `cd conf-registration-web`
 3. `npm install`
 4. `bower install`
+
+# Install WebStorm
+Install WebStorm from Jetbrains and open it. Import the project from where you cloned it. 
