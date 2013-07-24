@@ -14,3 +14,5 @@
 
 - All of the blocks should each be wrapped in a `ng-form` directive, to determine if the block is valid.
 
+### Blocks
+- Blocks will not interact with the page scope or the registration scope to update an answer.
