@@ -37,3 +37,11 @@ Run the following commands in Terminal or Command Prompt.
 
 # Install WebStorm
 Install WebStorm from Jetbrains and open it. Import the project from where you cloned it. 
+
+# Wire Front End Conference Registration UI to Back End Conference Registration REST Services API
+
+1. Open project in IDE (or some editor)
+2. Edit apps/scripts/services/httpUrlInterceptor.js
+3. Set config.url as follows, where REST services are available on hostname (and port):    
+`config.url = 'http://<hostname:port>/crs-http-json-api/rest/' + config.url;`
+
