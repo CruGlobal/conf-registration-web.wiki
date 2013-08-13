@@ -18,5 +18,5 @@ Authentication happens by a user clicking on a link taking the browser to an API
 1. Saves the token from the route parameters to `crsToken` cookie, using `$cookies`.
 2. Redirects the user to the route in the `intendedRoute` cooike, using $location.
 
-### `authorizationInterceptor`
+### Interceptor: `authorizationInterceptor`
 Sets the `Authorization` header to the token in the `crsToken` cookie.
