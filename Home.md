@@ -4,6 +4,7 @@
 
 ## Technical Documentation
 - [[Overview]]
+- [[Authentication]]
 - [[Registration]]
 - [[Conference-Data-View]]
 - [[Modifying-Registration-Form]]
