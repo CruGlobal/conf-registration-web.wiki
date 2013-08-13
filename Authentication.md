@@ -9,7 +9,7 @@ This factory is used on all routes that require authentication to visit successf
 
 Authentication happens by a user clicking on a link taking the browser to an API URL which handles the authentication and the provider interactions.
 
-### `#/auth/:token` Route
+### Route: `#/auth/:token`
 - No view
 - No controller
 - Only a single resolve, `redirectToIntendedRoute`.
