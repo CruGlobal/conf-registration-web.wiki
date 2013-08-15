@@ -1,11 +1,12 @@
 ### Factory: `enforceAuth`
 Used in the resolve property of routes that require authentication.
 
-1. Save the attempted route change as a session cookie (`intendedRoute`).
 2. If there is no saved authentication, open a dialog with links to login to our authentication providers.
 3. If there is a saved authentication, resolve the factory promise which allows the view and controller to load.
 
 Authentication happens by a user clicking on a link taking the browser to an API URL which handles the authentication and the provider interactions.
+
+Save the attempted route change as a session cookie (`intendedRoute`) by listening to the `$locationChangeStart` event.
 
 ### Route: `#/auth/:token`
 - No view
