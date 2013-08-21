@@ -44,3 +44,7 @@ Install WebStorm from Jetbrains and open it. Import the project from where you c
 3. Set config.url as follows, where REST services are available on hostname (and port):    
 `config.url = 'http://<hostname:port>/crs-http-json-api/rest/' + config.url;`
 
+# Using the Mock Backend
+
+1. Add `ngMockE2E` to the modules included in `confRegistrationWebApp` (at the top of app.js).
+2. Add `scripts/mockHttpBackend.js` to index.html.
