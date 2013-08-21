@@ -8,7 +8,8 @@
 # HTML
 - Use 2 spaces to indent.
 - Avoid lines longer than 120 characters.
-- Do not mix CSS in to the HTML.
+- Do not write CSS in HTML.
+- Do not write JS in HTML.
 - Use double quotes for attributes.
 
 # CSS
