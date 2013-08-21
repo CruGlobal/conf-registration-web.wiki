@@ -9,6 +9,7 @@
 - Use 2 spaces to indent.
 - Avoid lines longer than 120 characters.
 - Do not mix CSS in to the HTML.
+- Use double quotes for attributes.
 
 # CSS
 - Make Terry happy.
