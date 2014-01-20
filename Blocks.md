@@ -6,20 +6,20 @@
 ```
 
 ### Name
-`
+```
 {
   "firstName": "Steve",
   "lastName": "Frank"
 }
-`
+```
 
 ### Address
-`
+```
 {
   "address1": "100 Packerland Dr.",
   "address2": "Apt 401",
   "city": "Green Bay",
   "state": "WI",
-  "zip": "54304",
+  "zip": "54304"
 }
-`
+```
