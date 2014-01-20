@@ -1,4 +1,4 @@
-## Email
+### Email
 `
 {
   "text": "user@domain.com"
