@@ -1,3 +1,10 @@
+### textQuestion
+```
+{
+  "text": "Perfect score!"
+}
+```
+
 ### emailQuestion
 ```
 {
