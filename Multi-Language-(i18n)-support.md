@@ -22,7 +22,7 @@ locale_fr.json
 ### Location
 Files should be stored in /app/i18n/locale{lang_key}_{country_key}.json
 
-### To do items
+## To do items
  - Document text throughout the site that need to be translated
  - Build en_us translation file
  - Implement language file loading
