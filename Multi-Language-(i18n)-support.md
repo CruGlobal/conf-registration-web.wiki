@@ -15,3 +15,10 @@ locale_fr.json
   'GREETING': 'Bonjour'
 }
 ```
+
+#### To do items
+ - Document text throughout the site that need to be translated
+ - Build en_us translation file
+ - Implement language file loading
+ - Implement language detection
+ - Allow for user to choose alternate language
