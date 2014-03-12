@@ -51,3 +51,10 @@
 ```
 "AM"
 ```
+
+### selectQuestion
+```
+Calico: true
+Lethargic: true
+Swimmer: true
+```
