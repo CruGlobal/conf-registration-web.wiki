@@ -54,7 +54,7 @@
 
 ### selectQuestion
 ```
-Calico: true
-Lethargic: true
+Calico: true,
+Lethargic: true,
 Swimmer: true
 ```
