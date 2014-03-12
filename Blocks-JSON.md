@@ -1,15 +1,11 @@
 ### textQuestion
 ```
-{
-  "text": "Perfect score!"
-}
+"Perfect score!"
 ```
 
 ### emailQuestion
 ```
-{
-  "text": "user@domain.com"
-}
+"user@domain.com"
 ```
 
 ### nameQuestion
@@ -33,21 +29,15 @@
 
 ### phoneQuestion
 ```
-{
-  "text": "555-555-5555"
-}
+"555-555-5555"
 ```
 
 ### numberQuestion
 ```
-{
-  "text": "71"
-}
+"71"
 ```
 
 ### dateQuestion
 ```
-{
-  "text": "2014-01-01"
-}
+"2014-01-01"
 ```
