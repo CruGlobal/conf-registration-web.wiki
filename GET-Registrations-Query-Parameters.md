@@ -48,3 +48,16 @@ If a parameter is not specified, the default will be used.
 * yes
 * no (default)
 * only
+
+## Meta data ##
+The returned body also needs to include meta data
+```json
+{
+"registrations": "...",
+"meta": {
+"totalRegistrants": 200,
+"totalRegistrantsFilter": 100,
+"currentPage": 1,
+"totalPages" 5
+}
+}``
