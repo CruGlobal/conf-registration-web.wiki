@@ -51,7 +51,7 @@ If a parameter is not specified, the default will be used.
 
 ## Meta data ##
 The returned body also needs to include meta data
-```javascript 
+```json
 {
 "registrations": "...",
 "meta": {
@@ -59,5 +59,6 @@ The returned body also needs to include meta data
 "totalRegistrantsFilter": 100,
 "currentPage": 1,
 "totalPages": 5
-}}
+}
+}
 ```
