@@ -58,6 +58,6 @@ The returned body also needs to include meta data
 "totalRegistrants": 200,
 "totalRegistrantsFilter": 100,
 "currentPage": 1,
-"totalPages" 5
+"totalPages": 5
 }}
 ```
