@@ -51,7 +51,7 @@ If a parameter is not specified, the default will be used.
 
 ## Meta data ##
 The returned body also needs to include meta data
-```json
+```javascript 
 {
 "registrations": "...",
 "meta": {
