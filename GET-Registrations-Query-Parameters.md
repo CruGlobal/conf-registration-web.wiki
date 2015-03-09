@@ -53,7 +53,7 @@ If a parameter is not specified, the default will be used.
 The returned body also needs to include meta data
 ```json
 {
-"registrations": "...",
+"registrations": [],
 "meta": {
 "totalRegistrants": 200,
 "totalRegistrantsFilter": 100,
