@@ -8,10 +8,10 @@ If a parameter is not specified, the default will be used.
 **limit**: registrations per page (default: 20)
 
 **orderBy**: Column to sort registrations by.
-* firstName
-* lastName (default)
+* first_name
+* last_name(default)
 * email
-* createdTimestamp
+* created_timestamp
 * completedTimestamp
 * paid (totalPaid = calculatedTotalDue)
 * checkedInTimestamp
@@ -34,17 +34,17 @@ If a parameter is not specified, the default will be used.
 
 **filterRegType**: reg type id to filter registrations by
 
-**filterCheckin**:
+**includeCheckedin**:
 * yes (default)
 * no
 * only
 
-**filterWithdrawn**:
+**includeWithdrawn**:
 * yes (default)
 * no
 * only
 
-**filterIncomplete**:
+**includeIncomplete**:
 * yes
 * no (default)
 * only
