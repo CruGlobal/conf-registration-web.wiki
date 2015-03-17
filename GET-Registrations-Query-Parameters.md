@@ -12,7 +12,7 @@ If a parameter is not specified, the default will be used.
 * last_name (default)
 * email
 * created_timestamp
-* completedTimestamp
+* completed_timestamp
 * checked_in_timestamp
 * withdrawn_timestamp
 * paid (totalPaid = calculatedTotalDue)
