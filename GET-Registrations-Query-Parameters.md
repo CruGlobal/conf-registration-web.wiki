@@ -9,13 +9,13 @@ If a parameter is not specified, the default will be used.
 
 **orderBy**: Column to sort registrations by.
 * first_name
-* last_name(default)
+* last_name (default)
 * email
 * created_timestamp
 * completedTimestamp
+* checked_in_timestamp
+* withdrawn_timestamp
 * paid (totalPaid = calculatedTotalDue)
-* checkedInTimestamp
-* withdrawnTimestamp
 * (any block id)
 
 **order**:
